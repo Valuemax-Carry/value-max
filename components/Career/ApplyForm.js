@@ -278,6 +278,7 @@ export default function ApplyForm({ openForm, setOpenForm }) {
                   <option value="cashier">Cashier</option>
                   <option value="sales-associate">Sales Associate</option>
                   <option value="warehouse-staff">Warehouse Staff</option>
+                  <option value="accountant">Accountant</option>
                   <option value="customer-service">Customer Service</option>
                   <option value="management">Management</option>
                   <option value="other">Other</option>

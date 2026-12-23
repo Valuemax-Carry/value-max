@@ -301,10 +301,10 @@ export default function Hero() {
                     "/HeroSwiper/4.webp",
                     "/HeroSwiper/1.jpg",
                     "/HeroSwiper/5.jpg",
-                    "/HeroSwiper/9.png",
+                    "/HeroSwiper/14.jpg",
                     "/HeroSwiper/3.webp",
-                    "/HeroSwiper/10.png",
-                    "/HeroSwiper/11.jpg",
+                    "/HeroSwiper/11.png",
+                    "/HeroSwiper/13.jpg",
                   ].map((src, i) => (
                     <SwiperSlide key={i}>
                       <img
