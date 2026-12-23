@@ -297,8 +297,10 @@ export default function Hero() {
                   className="absolute inset-0 w-full h-full"
                 >
                   {[
+                    "/HeroSwiper/1.jpeg",
                     "/HeroSwiper/2.webp",
                     "/HeroSwiper/4.webp",
+                    "/HeroSwiper/2.jpeg",
                     "/HeroSwiper/15.jpg",
                     "/HeroSwiper/1.jpg",
                     "/HeroSwiper/5.jpg",
