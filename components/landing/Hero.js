@@ -299,6 +299,7 @@ export default function Hero() {
                   {[
                     "/HeroSwiper/2.webp",
                     "/HeroSwiper/4.webp",
+                    "/HeroSwiper/15.jpg",
                     "/HeroSwiper/1.jpg",
                     "/HeroSwiper/5.jpg",
                     "/HeroSwiper/14.jpg",
